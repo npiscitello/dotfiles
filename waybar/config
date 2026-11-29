@@ -19,6 +19,7 @@
 
   "modules-right": [
     "pulseaudio",
+		"battery",
     "cpu",
     "memory",
     "clock#date",
@@ -74,6 +75,15 @@
     "on-click-right": "kitty pulsemixer",
     "tooltip": false
   },
+
+	"battery": {
+		"tooltip": false,
+		"format": "{capacity}% {icon}",
+		"format-icons": {
+			"discharging": "",
+			"default": ""
+		},
+	},
 
   "custom/sep": {
     "format": "  |  ",

@@ -90,8 +90,8 @@ window#waybar.chromium {
 }
 
 #battery {
-    background-color: #ffffff;
-    color: #000000;
+    color: #ffffff;
+    background-color: #282e33;
 }
 
 #battery.charging {

@@ -40,6 +40,9 @@ set $locker swaylock -f
 # browser
 set $browser qutebrowser
 
+# set up idle behavior, requires 'swayidle' package
+exec swayidle before-sleep '$locker'
+
 # float certain apps by default
 for_window [app_id="org.keepassxc.KeePassXC"] floating enable
 for_window [app_id="org.gnupg.pinentry-qt"] floating enable
@@ -51,6 +54,7 @@ for_window [app_id="qalculate-gtk"] floating enable
 output * bg ../../wallpaper.png fill
 # display
 output HDMI-A-1 resolution 1920x1080 position 0,0 subpixel rgb
+output eDP-1 mode 3840x2160@60.002Hz
 
 ### Input configuration
 # options for all keyboards
@@ -195,6 +199,13 @@ mode "resize" {
     bindsym Escape mode "default"
 }
 bindsym $mod+r mode "resize"
+
+#
+# Audio
+#
+bindsym XF86AudioMute exec pulsemixer --toggle-mute
+bindsym XF86AudioLowerVolume exec pulsemixer --change-volume -5
+bindsym XF86AudioRaiseVolume exec pulsemixer --change-volume +5
 
 #
 # Status Bar:
