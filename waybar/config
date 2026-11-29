@@ -124,7 +124,7 @@
 
   "custom/l_simplenote": {
     "format": "    ",
-    "on-click": "simplenote",
+    "on-click": "simplenote --enable-features=UseOzonePlatform --ozone-platform=wayland",
     "tooltip": false
   },
 
