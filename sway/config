@@ -223,5 +223,12 @@ bar {
     swaybar_command waybar
 }
 
+#
+# Tray Applications:
+#
+exec nm-applet --indicator
+exec protonmail-bridge
+
+
 # auto-lock on start (no autologin, so we don't need this anymore)
 exec $locker
