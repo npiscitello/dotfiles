@@ -208,6 +208,14 @@ bindsym XF86AudioLowerVolume exec pulsemixer --change-volume -5
 bindsym XF86AudioRaiseVolume exec pulsemixer --change-volume +5
 
 #
+# Laptop Backlight
+#
+# because of a bios glitch, this requires holding the fn key - the default
+# brightness keys both report as a microphone mute button
+bindsym F3 exec brightnessctl --min-value=5% s 5%-
+bindsym F4 exec brightnessctl s 5%+
+
+#
 # Status Bar:
 #
 # Read `man 5 sway-bar` for more information about this section.
