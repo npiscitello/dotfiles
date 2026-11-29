@@ -9,8 +9,10 @@
 		"custom/l_simplenote",
     "custom/l_calc",
     "custom/sep",
+		"tray",
+		"custom/sep",
     "sway/workspaces",
-    "sway/mode"
+    "sway/mode",
   ],
 
   "modules-center": [
@@ -148,5 +150,10 @@
     "format": "    ",
     "on-click": "swaylock -f && systemctl suspend; sway reload",
     "tooltip": false
-  }
+  },
+
+	"tray": {
+		"icon-size": 20,
+		"spacing": 10
+	}
 }
