@@ -134,7 +134,7 @@
 
   "custom/lock": {
     "format": "    ",
-    "on-click": "swaylock -f",
+    "on-click": "swaylock -f; sway reload",
     "tooltip": false
   },
 

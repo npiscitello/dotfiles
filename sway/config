@@ -216,4 +216,4 @@ bar {
 }
 
 # auto-lock on start (no autologin, so we don't need this anymore)
-#exec $locker
+exec $locker
