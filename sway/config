@@ -61,6 +61,13 @@ input type:keyboard {
   repeat_delay 250
 }
 
+input type:touchpad {
+	tap enabled
+	natural_scroll enabled
+	scroll_factor 0.5
+	tap_button_map lrm
+}
+
 ### Key bindings
 
 # start a terminal
