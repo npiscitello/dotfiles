@@ -1,7 +1,7 @@
 font=Ubuntu
 indicator-radius=100
 indicator-thickness=15
-indicator-idle-visible
+#indicator-idle-visible
 indicator-caps-lock
 indicator-y-position=175
 ignore-empty-password
