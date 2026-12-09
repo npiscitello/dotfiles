@@ -28,6 +28,9 @@ export QT_QPA_PLATFORMTHEME=qt5ct
 # make GTK apps use wayland
 export GDK_BACKEND=wayland
 
+# GTK dark mode???
+export GTK_THEME=Adwaita-dark
+
 # for esp8266 development
 export IDF_PATH=~/sdk/ESP8266_RTOS_SDK
 alias idf_init="source $IDF_PATH/export.sh"

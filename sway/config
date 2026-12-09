@@ -54,7 +54,7 @@ for_window [app_id="qalculate-gtk"] floating enable
 output * bg ../../wallpaper.png fill
 # display
 output HDMI-A-1 resolution 1920x1080 position 0,0 subpixel rgb
-output eDP-1 mode 3840x2160@60.002Hz
+output eDP-1 mode 3840x2160@60.002Hz scale 2
 
 ### Input configuration
 # options for all keyboards

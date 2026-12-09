@@ -1,2 +1,2 @@
-sway
+sway --unsupported-gpu
 dbus-launch
